@@ -75,40 +75,6 @@ I focus on **scalable architecture, production reliability, and measurable busin
 
 ---
 
-##  Featured Projects
-
-###  Insurance Claim Fraud Detection System
-- Distributed ML architecture for high-volume claim processing
-- Handled severe class imbalance (~2%)
-- Modular production-ready project structure
-- Real-time fraud scoring API
-- AWS deployment with CI/CD automation
-
----
-
-###  Brain Tumor Detection (Deep Learning)
-- Processed ~19,000 MRI images
-- VGG19 achieved ~98% accuracy
-- YOLOv8 implemented for real-time detection
-- Full evaluation pipeline (Confusion Matrix, Precision, Recall, F1)
-
----
-
-###  RAG-Based AI Chatbot
-- Built document-aware chatbot using LLM APIs
-- Implemented retrieval layer for context grounding
-- Added retry logic, rate-limit handling
-- Designed modular backend architecture
-
----
-
-###  Banking Management System
-- Python + MySQL backend
-- Modular architecture
-- Transaction handling & search optimization
-
----
-
 ##  Tech Stack
 
 **Languages:**  
@@ -130,29 +96,6 @@ PostgreSQL, MySQL
 
 **Tools:**  
 Jupyter Notebook, Git, VS Code  
-
----
-
-##  Current Focus
-
-- Distributed ML System Design
-- Production MLOps Architecture
-- Real-time Inference Systems (<100ms latency)
-- Fraud Detection with Delayed Labels
-- Scalable AI Chatbot Systems
-
----
-
-##  Career Objective
-
-Targeting roles as:
-
-- Machine Learning Engineer
-- Data Scientist
-- MLOps Engineer
-- AI Systems Engineer
-
-I aim to build **high-impact, production-grade AI systems** that scale.
 
 ---
 
