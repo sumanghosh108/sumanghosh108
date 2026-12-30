@@ -1,104 +1,47 @@
-# Hi there... I'm Suman Ghosh  
+# Hi, I'm Suman Ghosh
 
-**Machine Learning Engineer | Data Scientist | MLOps | AI Systems Builder**
+**Senior Software Development Engineer (Backend & Distributed Systems) | AI/ML & Cloud Architect**
 
-I design and deploy **production-grade Machine Learning systems** that solve real-world business problems.  
-Currently focused on **end-to-end ML pipelines, scalable distributed systems, cloud-native ML deployments, and AI chatbot architectures.**
+I architect and deploy **high-throughput backend microservices** and **production-grade AI/ML systems** on AWS—bridging Java/Spring Boot distributed architectures with scalable GenAI and MLOps pipelines.
 
 ---
 <!--TECH_STACK_START-->
 
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Java](https://img.shields.io/badge/Java_8%2F17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
-![PLpgSQL](https://img.shields.io/badge/PLpgSQL-blue?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-blue?style=for-the-badge)
-![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-blue?style=for-the-badge)
-![Dockerfile](https://img.shields.io/badge/Dockerfile-blue?style=for-the-badge)
-![Batchfile](https://img.shields.io/badge/Batchfile-blue?style=for-the-badge)
-![Makefile](https://img.shields.io/badge/Makefile-blue?style=for-the-badge)
-![EJS](https://img.shields.io/badge/EJS-blue?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 <!--TECH_STACK_END-->
 ---
 
-##  Professional Summary
+## Impact & Highlights
 
-Machine Learning Engineer with building scalable ML systems and deploying them on AWS.
-
-- Designed high-volume **Insurance Fraud Detection System (~2% fraud imbalance)**
-- Built modular ML pipelines (ingestion → feature engineering → training → inference → monitoring)
-- Deployed models using **AWS SageMaker, EC2, S3**
-- Implemented **CI/CD using GitHub Actions & Docker**
-- Reduced manual ML operations workload by ~70%
-- Built **RAG-based AI Chatbots** with LLM integration
-- Optimized cloud infrastructure & inference cost
-
-I focus on **scalable architecture, production reliability, and measurable business impact.**
+- **Distributed Backend Architecture:** Designed and built scalable microservices with **Java (8/17), Spring Boot, Feign Client, Service Discovery, and Spring Security (JWT)**, backed by **Kafka** for event-driven messaging and **Redis** for low-latency caching.
+- **Database & ORM Engineering:** Engineered high-performance schemas and query optimizations across **PostgreSQL, MySQL, and MongoDB** using **Hibernate/JPA** (fetch tuning, caching, ACID transactions, indexing).
+- **Production ML & GenAI Systems:** Architected a high-volume **Insurance Fraud Detection System (~2% class imbalance)** and **RAG-based AI Chatbots** (FastAPI, LLMs, Vector DBs).
+- **Cloud & DevOps Automation:** Deployed containerized services and ML endpoints on **AWS (SageMaker, EC2, S3)** with automated **Docker & GitHub Actions CI/CD**, cutting manual operational overhead by **~70%**.
 
 ---
 
-##  Core Expertise
+## Core Competencies
 
-###  Machine Learning & AI
-- Supervised Learning (Logistic Regression, Random Forest, Gradient Boosting)
-- Deep Learning (CNN, VGG19, YOLOv8)
-- Imbalanced Data Handling (SMOTE, Class Weighting, Threshold Tuning)
-- Model Evaluation (Precision-Recall, F1, ROC-AUC)
-- Feature Engineering for large-scale datasets
-
-###  Chatbot & GenAI Systems
-- RAG (Retrieval-Augmented Generation)
-- LLM Integration
-- Prompt Engineering
-- Vector Databases
-- API-based AI services
-- FastAPI-based chatbot deployment
-
-###  MLOps & Deployment
-- AWS SageMaker (Training Jobs, Endpoints)
-- CI/CD with **GitHub Actions**
-- Docker-based containerization
-- Model Versioning & Experiment Tracking
-- Automated Retraining Pipelines
-- Structured Logging & Monitoring
-
-###  Data Engineering
-- ETL Pipeline Design
-- Large-scale data preprocessing
-- PostgreSQL, MySQL
-- Pandas, NumPy
+| Domain | Stack & Architecture |
+| :--- | :--- |
+| **Backend & Microservices** | Java 8/17, Spring Boot, REST APIs, Spring Security (JWT), Microservices (Feign, Discovery), Multithreading & JVM Internals, FastAPI |
+| **System Design & Quality** | HLD & LLD, SOLID Principles, Design Patterns, Event-Driven Systems (Kafka), Caching (Redis), JUnit, EasyMock, SonarQube |
+| **Databases & ORM** | PostgreSQL, MySQL, MongoDB, Hibernate/JPA (JPQL/HQL), Query Optimization, Indexing, Transactions |
+| **AI/ML & MLOps** | RAG, LLMs, Prompt Engineering, Vector DBs, Scikit-learn, TensorFlow, YOLOv8, End-to-End ML Pipelines |
+| **Cloud & DevOps** | AWS (EC2, S3, SageMaker), Docker, GitHub Actions CI/CD, Maven, Linux, Shell Scripting, Agile/SCRUM |
 
 ---
 
-##  Tech Stack
-
-**Languages:**  
-Python, SQL  
-
-**ML/DL:**  
-Scikit-learn, TensorFlow, YOLOv8  
-
-**GenAI & Chatbots:**  
-LLMs, RAG, Prompt Engineering  
-
-**Cloud & DevOps:**  
-AWS (SageMaker, EC2, S3)  
-Docker  
-GitHub Actions  
-
-**Databases:**  
-PostgreSQL, MySQL  
-
-**Tools:**  
-Jupyter Notebook, Git, VS Code  
-
----
-
-##  Engineering Philosophy
-
-> “Model accuracy is important. Production reliability is mandatory.”
+> *“Clean architecture scales. Production reliability is non-negotiable.”*
