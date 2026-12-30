@@ -1,6 +1,6 @@
 # Hi, I'm Suman Ghosh
 
-**Senior Software Development Engineer (Backend & Distributed Systems) | AI/ML & Cloud Architect**
+**Software Development Engineer (Backend & Distributed Systems) | AI/ML & Cloud Architect**
 
 I architect and deploy **high-throughput backend microservices** and **production-grade AI/ML systems** on AWS—bridging Java/Spring Boot distributed architectures with scalable GenAI and MLOps pipelines.
 
@@ -9,7 +9,10 @@ I architect and deploy **high-throughput backend microservices** and **productio
 
 ![Java](https://img.shields.io/badge/Java_8%2F17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring IoC](https://img.shields.io/badge/Spring_IoC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-007ACC?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -28,7 +31,7 @@ I architect and deploy **high-throughput backend microservices** and **productio
 - **Distributed Backend Architecture:** Designed and built scalable microservices with **Java (8/17), Spring Boot, Feign Client, Service Discovery, and Spring Security (JWT)**, backed by **Kafka** for event-driven messaging and **Redis** for low-latency caching.
 - **Database & ORM Engineering:** Engineered high-performance schemas and query optimizations across **PostgreSQL, MySQL, and MongoDB** using **Hibernate/JPA** (fetch tuning, caching, ACID transactions, indexing).
 - **Production ML & GenAI Systems:** Architected a high-volume **Insurance Fraud Detection System (~2% class imbalance)** and **RAG-based AI Chatbots** (FastAPI, LLMs, Vector DBs).
-- **Cloud & DevOps Automation:** Deployed containerized services and ML endpoints on **AWS (SageMaker, EC2, S3)** with automated **Docker & GitHub Actions CI/CD**, cutting manual operational overhead by **~70%**.
+- **Cloud & DevOps Automation:** Deployed containerized services and ML endpoints on **AWS** with automated **Docker & GitHub Actions CI/CD**, cutting manual operational overhead by **~70%**.
 
 ---
 
@@ -40,7 +43,7 @@ I architect and deploy **high-throughput backend microservices** and **productio
 | **System Design & Quality** | HLD & LLD, SOLID Principles, Design Patterns, Event-Driven Systems (Kafka), Caching (Redis), JUnit, EasyMock, SonarQube |
 | **Databases & ORM** | PostgreSQL, MySQL, MongoDB, Hibernate/JPA (JPQL/HQL), Query Optimization, Indexing, Transactions |
 | **AI/ML & MLOps** | RAG, LLMs, Prompt Engineering, Vector DBs, Scikit-learn, TensorFlow, YOLOv8, End-to-End ML Pipelines |
-| **Cloud & DevOps** | AWS (EC2, S3, SageMaker), Docker, GitHub Actions CI/CD, Maven, Linux, Shell Scripting, Agile/SCRUM |
+| **Cloud & DevOps** | AWS, Docker, GitHub Actions CI/CD, Maven, Linux, Shell Scripting, Agile/SCRUM |
 
 ---
 
